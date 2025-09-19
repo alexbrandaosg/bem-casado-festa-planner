@@ -1,0 +1,38 @@
+
+@layer components {
+  .section-container {
+    @apply max-w-2xl mx-auto px-3 sm:px-4 py-4 sm:py-6;
+  }
+  
+  .section-title {
+    @apply text-lg sm:text-xl md:text-2xl font-bold mb-3 sm:mb-4 text-gray-800 text-center;
+  }
+  
+  .section-divider {
+    @apply w-full h-0.5 bg-gray-100 my-4 sm:my-6;
+  }
+  
+  /* Button styles */
+  button[type="button"], button[type="submit"] {
+    @apply rounded-full;
+  }
+  
+  /* Input styles */
+  input, select, textarea {
+    @apply rounded-2xl text-center;
+  }
+  
+  /* Card styles */
+  .card, .card-like {
+    @apply rounded-3xl shadow-md;
+  }
+  
+  /* Header animation styles */
+  .header {
+    transition: transform 0.3s ease;
+  }
+  
+  .header--collapsed {
+    transform: translateY(-100%);
+  }
+}

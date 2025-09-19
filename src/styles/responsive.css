@@ -1,0 +1,117 @@
+
+@layer base {
+  /* Mobile typography adjustments */
+  @media (max-width: 640px) {
+    h2, .h2 {
+      font-size: 18px;
+    }
+    
+    p, label, .body-text {
+      font-size: 14px;
+    }
+    
+    button, .btn-text {
+      font-size: 14px;
+    }
+    
+    .card-content {
+      padding: 0.5rem;
+    }
+    
+    /* Adjust body padding for smaller header on mobile */
+    body {
+      padding-top: calc(var(--header-height-mobile) + 15px);
+    }
+    
+    /* Make navigation text smaller on mobile */
+    header nav button {
+      font-size: 12px;
+    }
+    
+    /* Make form spacing tighter on mobile */
+    .space-y-4 > * + * {
+      margin-top: 0.75rem;
+    }
+    
+    /* Make form fields more compact */
+    input, select, textarea {
+      padding-top: 0.375rem;
+      padding-bottom: 0.375rem;
+    }
+    
+    /* Incentive message spacing */
+    .py-8 {
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+    }
+    
+    /* Catalog section mobile spacing - more proportional */
+    .section-container:first-child {
+      padding-top: 3rem;
+    }
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 640px) {
+  .mobile-full-width {
+    width: 100%;
+  }
+  
+  .mobile-stack {
+    flex-direction: column;
+  }
+  
+  .mobile-gap-2 {
+    gap: 0.375rem;
+  }
+  
+  /* Stack tabs vertically on mobile */
+  [role="tablist"].inline-flex {
+    flex-direction: column;
+    gap: 0.375rem;
+    width: 100%;
+  }
+  
+  [role="tablist"].inline-flex button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Adjust header nav spacing on mobile */
+  header nav {
+    gap: 1px !important;
+  }
+  
+  /* Add more compact spacing for form sections */
+  .section-container {
+    margin-bottom: 0.5rem;
+  }
+  
+  /* Total value highlight */
+  .bg-[#FED7C3] {
+    background-color: #FED7C3;
+  }
+}
+
+/* Desktop - reduce spacing between first and second section */
+@media (min-width: 641px) {
+  .section-container:first-child {
+    margin-bottom: 1rem;
+  }
+}
+
+/* Modal responsiveness adjustments */
+@media (max-width: 640px) {
+  .modal-content {
+    width: 95%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0.75rem;
+  }
+  
+  .color-preview {
+    width: 100%;
+    height: 60px;
+  }
+}
